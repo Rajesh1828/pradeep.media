@@ -1,0 +1,965 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Digital Marketing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+    <!-- Google Fonts -->
+    <!-- <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet"> -->
+
+    <!-- Bootstrap Icons -->
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"> -->
+
+    <!--style sheet-->
+    <link rel="stylesheet" href="websiteDevelopment.css">
+
+    <!--partcles-->
+    <!-- <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script> -->
+
+
+    <style>
+   /* Common Styling for Floating Buttons */
+        .floating-btn {
+            position: fixed;
+            bottom: 20px;
+            background-color: #25D366;
+            /* Default WhatsApp Green */
+            color: white;
+            font-size: 1.3rem;
+            padding: 15px;
+            border-radius: 50%;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            transition: background 0.3s ease, transform 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        /* Hover Effect */
+        .floating-btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* WhatsApp Button - Positioned on the RIGHT */
+        .whatsapp-btn {
+            right: 20px;
+            background-color: #25D366;
+        }
+
+        /* Contact Button - Positioned on the LEFT */
+        .contact-btn {
+            left: 20px;
+            background-color: #007bff;
+            /* Blue for phone */
+        }
+
+        /* Phone Icon Hover Effect */
+        .contact-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- WhatsApp Floating Button (Right Side) -->
+    <a href="https://wa.me/8885757652" target="_blank" class="floating-btn whatsapp-btn">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Contact (Phone Call) Floating Button (Left Side) -->
+    <a href="tel:+918885757652" class="floating-btn contact-btn">
+        <i class="fa-solid fa-phone"></i>
+    </a>
+
+
+    <!-- Top Navbar -->
+    <div class="top-navbar d-flex justify-content-between align-items-center px-3">
+        <div>
+            <i class="bi bi-geo-alt"></i> Brodipet, guntur
+            <span class="mx-2">|</span>
+            <i class="bi bi-telephone"></i> <a href="tel:+918885757652">8885757652</a>
+        </div>
+        <div class="icons">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+    </div>
+
+    <!-- Main Navbar -->
+    <!-- Main Navbar -->
+    <nav class="navbar navbar-expand-lg sticky-top navbar-light bg-white">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="pradeep.media-final.png" alt="add Campus">
+                <!-- Replace with your logo image -->
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <!-- <li class="nav-item"><a class="nav-link" href="websiteDevelopment.html">Website Development</a></li> -->
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="Seo-audit.html" role="button"
+                            data-bs-toggle="dropdown">services</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="websitedevelopment.html"><img src="Flower.png"> website
+                                    development</a></li>
+                            <li><a class="dropdown-item" href=""><img src="Flower.png"> Data-Analyst</a></li>
+                            <li><a class="dropdown-item" href="seo-audit.html"><img src="Flower.png">SEO</a></li>
+
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="Seo-audit.html" role="button"
+                            data-bs-toggle="dropdown">SEO</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="technical-seo.html"><img src="Flower.png"> Technical
+                                    SEO</a></li>
+                            <li><a class="dropdown-item" href="seo-audit.html"><img src="Flower.png"> SEO Audits</a>
+                            </li>
+                            <li><a class="dropdown-item" href="local-seo.html"><img src="Flower.png"> local-SEO</a></li>
+                            <li><a class="dropdown-item" href="international-Seo.html"><img src="Flower.png">
+                                    International SEO</a></li>
+                            <li><a class="dropdown-item" href="ai-seo-optimization.html"> <img src="Flower.png"> AI SEO
+                                    Optimization</a></li>
+                            <li><a class="dropdown-item" href="optimization-max.html"> <img src="Flower.png">
+                                    Optimization max</a></li>
+                            <li><a class="dropdown-item" href="e-commerce-seo.html"> <img src="Flower.png"> E-commerce
+                                    SEO</a></li>
+                            <li><a class="dropdown-item" href="contentmarketing.html"><img src="Flower.png"> Content
+                                    Marketing</a></li>
+                            <li><a class="dropdown-item" href="seo-migration-services.html"> <img src="Flower.png"> SEO
+                                    Migration Services</a>
+                            </li>
+                        </ul>
+                    </li>
+
+
+                    <!-- <li class="nav-item"><a class="nav-link" href="#">Data Analytics</a></li> -->
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Paid
+                            Media</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="ppc.html"><img src="Flower.png">PPC</a></li>
+                            <li><a class="dropdown-item" href="ppcauditsservices.html"><img src="Flower.png">PPC Audits
+                                    Services </a></li>
+                            <li><a class="dropdown-item" href="programatic-ad.html"><img src="Flower.png">Programmatic
+                                    Advertising</a></li>
+                            <li><a class="dropdown-item" href="googleShopping.html"><img src="Flower.png">Google
+                                    Shopping</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Social
+                            Media</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="instagramads.html"><img src="Flower.png">Instagram
+                                    Ads</a></li>
+                            <li><a class="dropdown-item" href="facebookads.html"><img src="Flower.png">Facebook Ads</a>
+                            </li>
+                            <li><a class="dropdown-item" href="Linkdinads.html"><img src="Flower.png">Linkedin Ads</a>
+                            </li>
+                            <li><a class="dropdown-item" href="youtubeads.html"><img src="Flower.png">Youtube Ads</a>
+                            </li>
+                            <!-- <li><a class="dropdown-item" href="">Reddit Ads</a></li> -->
+                            <li><a class="dropdown-item" href="analytic&reporting.html"><img src="Flower.png">Analytics
+                                    & Reporting</a></li>
+                        </ul>
+                    </li>
+                    <li><a class="nav-link" href="about.html">About</a></li>
+
+                </ul>
+                <a href="contact.html"><button class="contatus">contact-us</button></a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!--navbar Section end-->
+
+
+    <!--hero section with breadcrumb-->
+
+
+    <div class="container-1">
+        <nav class="hero-breadcrumb">
+            <span class="hero-breadcrumb"><a href=""> </a> <span class="bread-crumb-bold"><a href="index.html">Home</a>
+                </span> / <span class="breadcrumb-black">Website Development</span></span>
+        </nav>
+        <div class="hero-section-gradient">
+            <h1>
+                <span> Web development that delivers, powered by creativity.</span>
+            </h1>
+        </div>
+        <p class="hero-paragraph"> Amplify your online presence with high-performance websites, strategic design, and
+            seamless user experiences that engage a wider audience</p>
+
+
+        <button class="contatus-1">get in touch</button>
+
+
+    </div>
+
+    <!--second section-->
+
+    <section class="seo-section">
+        <div class="seo-container">
+            <div class="seo-heading">
+                <h1>
+                    Bespoke website development, tailored to your business vision.<span>.</span>
+                </h1>
+            </div>
+            <div class="seo-content">
+                <p>
+                    At Pradeep Media, we don’t believe in one-size-fits-all web solutions. As a trusted website
+                    development agency, we take the time to understand your business, industry, and goals to build a
+                    digital presence that drives long-term success. From <strong class="highlight">custom website
+                        development</strong> and on-page optimisation to <strong class="highlight">digital
+                        branding</strong> and online PR, we act as an extension of your team — ensuring every move we
+                    make is aligned with your growth.
+                </p>
+
+            </div>
+        </div>
+    </section>
+
+    <!--section three-->
+
+    <section style="background-color: rgb(232, 232, 232); height: auto;">
+        <div class="container py-5"
+            style="min-height: 60vh; background: var(--section-bg, rgba(255, 255, 255, 0.1)); backdrop-filter: blur(50px); border-radius: 10px;">
+            <div class="section-heading">
+                <h2>Web development is about <strong>people, and so are we<span>.</span></strong></h2>
+                <p>Behind every impactful website is a team of developers and designers who live and breathe digital
+                    innovation. We live and breathe code, design, and digital experiences.We live and breathe code,
+                    design, and digital experiences.</p>
+            </div>
+
+            <div class="row gy-5" id="card-row">
+                <div class="col-md-4 d-flex">
+                    <div class="card-custom flex-fill">
+                        <img src="/images/pie1.svg" alt="Insight and Strategy" class="card-img">
+                        <h6 class="text-muted">THE THINKING</h6>
+                        <h5><strong>Insight and Strategy</strong></h5>
+                        <p>
+                            Success starts with understanding people — your users, their needs, and what drives their
+                            decisions online. Our team of web strategists and UX analysts uncover powerful insights
+                            through competitor audits, user behavior, and design trends, shaping a website strategy that
+                            gives your brand a digital edge.
+                        </p>
+
+                    </div>
+                </div>
+                <div class="col-md-4 d-flex">
+                    <div class="card-custom flex-fill">
+                        <img src="/images/pie2.svg" alt="Channel Execution" class="card-img">
+                        <h6 class="text-muted">THE DOING</h6>
+                        <h5><strong>Website Execution</strong></h5>
+                        <p>
+                            Great websites aren’t built by chance — they’re crafted through precision and iteration. Our
+                            development team is constantly refining, testing, and optimizing every element — from
+                            performance and responsiveness to SEO and user experience — to ensure your site runs at its
+                            best. We move fast, adapting in real-time to keep your digital presence sharp. Because a
+                            high-performing website isn't a one-time launch — it's a continuous evolution.
+                        </p>
+
+                    </div>
+                </div>
+                <div class="col-md-4 d-flex">
+                    <div class="card-custom flex-fill">
+                        <img src="/images/pie3.svg" alt="Data and Analytics" class="card-img">
+                        <h6 class="text-muted">THE MEASURING</h6>
+                        <h5><strong>Performance & Analytics</strong></h5>
+                        <p>
+                            A website’s true value lies in how it performs. Our experts dive deep into user
+                            interactions, load times, engagement, and conversions — transforming data into actionable
+                            insights. With real-time analytics and transparent reporting, we help you understand what’s
+                            working, where to improve, and how to maximize your return on every digital investment.
+                        </p>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!--section four-->
+
+
+
+    <div class="svc-container svc-services-container h-100vh">
+        <div class="row">
+            <div class="col-md-5">
+                <h2 class="svc-services-title">
+                    Our <span class="gradient-text">services.</span>
+                </h2>
+                <p class="svc-services-description">
+                    We love working with ambitious brands who are looking for a website development partner with a
+                    growth mindset and a passion for creating impact.
+                    Our range of services — from custom development and UX design to performance optimization — are
+                    built to work together, accelerating your digital growth and delivering real results.
+                </p>
+                <button class="svc-work-btn">Work with us</button>
+            </div>
+
+            <div class="col-md-7">
+                <div class="svc-accordion" id="servicesAccordion">
+
+                    <!-- Accordion Items -->
+                    <div class="svc-accordion-item">
+                        <h2 class="svc-accordion-header" id="headingOne">
+                            <button class="svc-accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseOne" aria-expanded="false" aria-controls="collapseOne">
+                                Paid Search <span class="icon">+</span>
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="svc-accordion-collapse collapse" aria-labelledby="headingOne"
+                            data-bs-parent="#servicesAccordion">
+                            <div class="svc-accordion-body">
+                                Paid Search is about showing up at the right moment — when your audience is actively
+                                searching for solutions you offer. Our team builds data-driven PPC campaigns that focus
+                                on high-intent keywords, smart bidding strategies, and continuous optimization to drive
+                                qualified traffic and measurable ROI. From Google Ads to Bing, we ensure every click
+                                counts.
+
+                                <strong><a href="#">Learn more</a></strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="svc-accordion-item">
+                        <h2 class="svc-accordion-header" id="headingTwo">
+                            <button class="svc-accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                SEO <span class="icon">+</span>
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="svc-accordion-collapse collapse" aria-labelledby="headingTwo"
+                            data-bs-parent="#servicesAccordion">
+                            <div class="svc-accordion-body">
+                                SEO is more than just keywords — it's about building a strong foundation for long-term
+                                online visibility. Our SEO specialists focus on technical SEO, on-page optimisation,
+                                content strategy, and backlink building to help your website rank higher and perform
+                                better. Whether you're looking to improve local search presence or dominate global
+                                rankings, we tailor strategies that drive sustainable organic growth.
+                                <strong><a href="#">Learn more</a></strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="svc-accordion-item">
+                        <h2 class="svc-accordion-header" id="headingThree">
+                            <button class="svc-accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Paid Social <span class="icon">+</span>
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="svc-accordion-collapse collapse" aria-labelledby="headingThree"
+                            data-bs-parent="#servicesAccordion">
+                            <div class="svc-accordion-body">
+                                Paid social isn’t just about impressions — it’s about impact. We create targeted
+                                campaigns across platforms like Facebook, Instagram, LinkedIn, and TikTok to engage your
+                                ideal audience where they spend their time. From creative ad design to audience
+                                segmentation and real-time performance tracking, we make sure every ad drives results,
+                                not just likes.
+                                <strong><a href="#">Learn more</a></strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="svc-accordion-item">
+                        <h2 class="svc-accordion-header" id="headingFour">
+                            <button class="svc-accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                Content Marketing <span class="icon">+</span>
+                            </button>
+                        </h2>
+                        <div id="collapseFour" class="svc-accordion-collapse collapse" aria-labelledby="headingFour"
+                            data-bs-parent="#servicesAccordion">
+                            <div class="svc-accordion-body">
+                                Great content isn’t just written — it’s strategized. Our content marketing team crafts
+                                compelling blogs, landing pages, and brand stories that resonate with your audience and
+                                support SEO, social, and conversion goals. Whether it’s educational, persuasive, or
+                                SEO-rich, we create content that builds trust, authority, and engagement — turning
+                                visitors into loyal customers.
+                                <strong><a href="#">Learn more</a></strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="svc-accordion-item">
+                        <h2 class="svc-accordion-header" id="headingFive">
+                            <button class="svc-accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseFive" aria-expanded="false" aria-controls="collapseFive">
+                                Email Marketing <span class="icon">+</span>
+                            </button>
+                        </h2>
+                        <div id="collapseFive" class="svc-accordion-collapse collapse" aria-labelledby="headingFive"
+                            data-bs-parent="#servicesAccordion">
+                            <div class="svc-accordion-body">
+                                Email marketing is one of the most powerful tools for building relationships and driving
+                                conversions. We design and execute targeted email campaigns that nurture leads,
+                                re-engage past visitors, and retain loyal customers. From strategy and segmentation to
+                                automation and performance tracking — we help you send the right message, to the right
+                                person, at the right time.
+
+                                <strong><a href="#">Learn more</a></strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="svc-accordion-item">
+                        <h2 class="svc-accordion-header" id="headingSix">
+                            <button class="svc-accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseSix" aria-expanded="false" aria-controls="collapseSix">
+                                Influencer Marketing <span class="icon">+</span>
+                            </button>
+                        </h2>
+                        <div id="collapseSix" class="svc-accordion-collapse collapse" aria-labelledby="headingSix"
+                            data-bs-parent="#servicesAccordion">
+                            <div class="svc-accordion-body">
+                                Influencer Marketing is all about trust and relevance. We connect your brand with the
+                                right influencers who align with your values and audience — from micro-creators to
+                                well-known names. Through strategic partnerships, authentic content, and audience
+                                engagement, we help your message reach new communities, boost credibility, and drive
+                                meaningful results across social platforms.
+                                <strong><a href="#">Learn more</a></strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="svc-accordion-item">
+                        <h2 class="svc-accordion-header" id="headingSeven">
+                            <button class="svc-accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseSeven" aria-expanded="false" aria-controls="collapseSeven">
+                                Affiliate Marketing <span class="icon">+</span>
+                            </button>
+                        </h2>
+                        <div id="collapseSeven" class="svc-accordion-collapse collapse" aria-labelledby="headingSeven"
+                            data-bs-parent="#servicesAccordion">
+                            <div class="svc-accordion-body">
+                                Affiliate marketing helps you scale your reach through strategic partnerships that
+                                reward results. We build and manage affiliate programs that connect your brand with
+                                trusted publishers and influencers who promote your offerings. From tracking and
+                                commission structures to partner outreach and campaign optimization — we handle it all
+                                to ensure maximum ROI and sustainable growth.
+                                <strong><a href="#">Learn more</a></strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="svc-accordion-item">
+                        <h2 class="svc-accordion-header" id="headingEight">
+                            <button class="svc-accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseEight" aria-expanded="false" aria-controls="collapseEight">
+                                Analytics & Reporting <span class="icon">+</span>
+                            </button>
+                        </h2>
+                        <div id="collapseEight" class="svc-accordion-collapse collapse" aria-labelledby="headingEight"
+                            data-bs-parent="#servicesAccordion">
+                            <div class="svc-accordion-body">
+                                Every click, visit, and interaction tells a story — and we help you listen. Our
+                                analytics and reporting services provide deep insights into your website and campaign
+                                performance. From user behavior and traffic sources to conversions and KPIs, we deliver
+                                clear, real-time dashboards and reports that empower you to make informed decisions and
+                                continuously improve results.
+                                <strong><a href="#">Learn more</a></strong>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="svc-accordion-item">
+                        <h2 class="svc-accordion-header" id="headingNine">
+                            <button class="svc-accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseNine" aria-expanded="false" aria-controls="collapseNine">
+                                Conversion Rate Optimization (CRO) <span class="icon">+</span>
+                            </button>
+                        </h2>
+                        <div id="collapseNine" class="svc-accordion-collapse collapse" aria-labelledby="headingNine"
+                            data-bs-parent="#servicesAccordion">
+                            <div class="svc-accordion-body">
+                                Traffic means nothing without results. Our CRO experts analyze user behavior, design
+                                flow, and content engagement to identify drop-off points and friction areas. Through A/B
+                                testing, heatmaps, funnel analysis, and UX improvements, we optimize every step of the
+                                user journey — helping you boost conversions, reduce bounce rates, and increase ROI from
+                                your existing traffic.
+                                <strong><a href="#">Learn more</a></strong>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--section five-->
+    <section style="background-color: #a02059">
+        <div class="section-five-seo-container-2">
+            <h1 class="section-five-seo-main-heading">Our approach to website development.</h1>
+            <div class="section-five-seo-content">
+                <div class="section-five-seo-column">
+                    <div class="section-five-seo-number">01</div>
+                    <h2 class="section-five-seo-title">Discovery & Planning</h2>
+                    <p class="section-five-seo-description" style="text-align: justify;">
+                        At Pradeep Media, we believe a powerful website is more than just good design — it’s built with
+                        user intent at its core. Our development approach starts by understanding your audience’s
+                        journey, structuring content and functionality around how users interact with your brand online.
+                        From informational pages that build trust, to action-driven layouts that convert, we craft
+                        tailored experiences for every stage of the user journey. Our team also focuses on performance,
+                        responsiveness, and accessibility to ensure your website doesn’t just look great, but performs
+                        exceptionally across all devices. Every element we build is designed to engage your audience and
+                        drive meaningful business results.
+
+                    </p>
+                </div>
+                <div class="section-five-seo-column">
+                    <div class="section-five-seo-number">02</div>
+                    <h2 class="section-five-seo-title">Wireframing & UX Design</h2>
+                    <p class="section-five-seo-description" style="text-align: justify;">
+                        At Pradeep Media, our wireframing and UX design process lays the foundation for a successful
+                        website. We begin by mapping out intuitive user flows and page layouts that focus on clarity,
+                        accessibility, and purpose. Wireframes act as blueprints, helping us structure content and
+                        features based on user behavior and expectations. This stage is all about function — not final
+                        visuals — ensuring that every element has a role in guiding the user experience. Our goal is to
+                        create a logical, seamless journey that leads visitors to take meaningful actions, whether
+                        that’s making a purchase, booking a service, or submitting an inquiry.
+
+                    </p>
+                </div>
+            </div>
+            <div class="section-five-seo-content">
+                <div class="section-five-seo-column">
+                    <div class="section-five-seo-number">03</div>
+                    <h2 class="section-five-seo-title">UI Design </h2>
+                    <p class="section-five-seo-description">
+                        At Pradeep Media, UI Design is where creativity meets usability. Building on the wireframes, our
+                        designers craft visually appealing interfaces that reflect your brand identity while
+                        prioritising user experience. Every color, icon, button, and font is carefully selected to
+                        create a consistent, intuitive, and aesthetically pleasing design. Our goal is not just to make
+                        your site look good — but to ensure it feels effortless to use, guiding visitors smoothly
+                        through every interaction.
+
+                    </p>
+                </div>
+                <div class="section-five-seo-column">
+                    <div class="section-five-seo-number">04</div>
+                    <h2 class="section-five-seo-title">Development</h2>
+                    <p class="section-five-seo-description" style="text-align: justify;">
+                        Once the design is approved, our development team transforms it into a fully functional,
+                        high-performance website. Using clean, scalable code, we build responsive layouts that work
+                        seamlessly across all devices and browsers. But we don’t stop there — every site goes through
+                        rigorous testing for speed, compatibility, and functionality. From cross-browser checks to
+                        mobile responsiveness and form validations, we ensure your site is stable, secure, and ready for
+                        launch. At Pradeep Media, quality is built in, not added later.
+
+                    </p>
+                </div>
+            </div>
+            <div class="section-five-seo-content">
+                <div class="section-five-seo-column">
+                    <div class="section-five-seo-number">05</div>
+                    <h2 class="section-five-seo-title">Testing & Quality Assurance </h2>
+                    <p class="section-five-seo-description">
+                        Before your website goes live, we ensure everything works flawlessly. Our QA team at Pradeep
+                        Media performs thorough testing across all major browsers, devices, and screen sizes. We check
+                        functionality, speed, responsiveness, and security — leaving no stone unturned. From fixing bugs
+                        to optimizing performance, our rigorous quality assurance process guarantees a smooth,
+                        professional, and error-free user experience.
+
+                    </p>
+                </div>
+                <div class="section-five-seo-column">
+                    <div class="section-five-seo-number">06</div>
+                    <h2 class="section-five-seo-title">Launch & Support </h2>
+                    <p class="section-five-seo-description">
+                        Once everything is tested and approved, we handle a smooth, stress-free launch of your website.
+                        But our partnership doesn’t end there. At Pradeep Media, we offer ongoing support to keep your
+                        website secure, up-to-date, and performing at its best. From technical updates to content
+                        tweaks, we're here whenever you need us — ensuring your digital presence stays strong long after
+                        the launch.
+
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </section>
+
+
+    <!--section six-->
+
+
+
+
+    <div class="container review-container my-5" id="reviews">
+        <h2 class="text-center fw-bold">Pradeep Digital Reviews <span class="text-warning">4.6 ★</span></h2>
+        <p class="text-center text-muted">23 Verified Reviews</p>
+
+        <div id="reviewCarousel" class="carousel slide" data-bs-ride="carousel">
+            <!-- Indicators -->
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="0" class="active"></button>
+                <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="1"></button>
+                <button type="button" data-bs-target="#reviewCarousel" data-bs-slide-to="2"></button>
+            </div>
+
+            <div class="carousel-inner">
+                <!-- Slide 1 -->
+                <div class="carousel-item active">
+                    <div class="row">
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>4.5 <span class="stars">★★★★★</span></h5>
+                                <p>"Their honesty, determination, and flexibility are impressive."</p>
+                                <p class="text-muted">Director of Audiences, Rambert</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>5.0 <span class="stars">★★★★★</span></h5>
+                                <p>"They were very responsive, communicative, and helpful."</p>
+                                <p class="text-muted">Product Marketing Manager, Security Co</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>4.5 <span class="stars">★★★★☆</span></h5>
+                                <p>"They manage our project well, and deliverables are on time."</p>
+                                <p class="text-muted">Digital Marketing Manager</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>5.0 <span class="stars">★★★★★</span></h5>
+                                <p>"They're a joy to work with and an extension of our team."</p>
+                                <p class="text-muted">Head of Marketing, Investment Co</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 2 -->
+                <div class="carousel-item">
+                    <div class="row">
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>4.8 <span class="stars">★★★★★</span></h5>
+                                <p>"They consistently exceed our expectations."</p>
+                                <p class="text-muted">CEO, Tech Startup</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>4.7 <span class="stars">★★★★☆</span></h5>
+                                <p>"Their expertise in digital marketing is unmatched."</p>
+                                <p class="text-muted">CMO, Retail Brand</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>4.6 <span class="stars">★★★★☆</span></h5>
+                                <p>"Great communication and attention to detail."</p>
+                                <p class="text-muted">Founder, SaaS Company</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>5.0 <span class="stars">★★★★★</span></h5>
+                                <p>"Truly a top-tier service provider."</p>
+                                <p class="text-muted">Director, Finance Firm</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Slide 3 -->
+                <div class="carousel-item">
+                    <div class="row">
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>4.9 <span class="stars">★★★★★</span></h5>
+                                <p>"Our business has grown significantly due to their strategies."</p>
+                                <p class="text-muted">Owner, Ecommerce Brand</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>4.8 <span class="stars">★★★★☆</span></h5>
+                                <p>"They understand our needs better than anyone."</p>
+                                <p class="text-muted">Head of Growth, Startup</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>4.7 <span class="stars">★★★★☆</span></h5>
+                                <p>"Highly recommended for any serious business."</p>
+                                <p class="text-muted">Operations Manager, Logistics Co</p>
+                            </div>
+                        </div>
+                        <div class="col-md-3 col-12">
+                            <div class="review-card">
+                                <h5>5.0 <span class="stars">★★★★★</span></h5>
+                                <p>"An absolute pleasure to collaborate with."</p>
+                                <p class="text-muted">Creative Director, Agency</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <button class="carousel-control-prev" type="button" data-bs-target="#reviewCarousel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon">❮</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#reviewCarousel" data-bs-slide="next">
+                <span class="carousel-control-next-icon">❯</span>
+            </button>
+        </div>
+    </div>
+
+
+    <!--contact form-->
+
+    <div class="section-seven contact-wrapper">
+        <h1>Get in touch.</h1>
+        <p>Fields marked with an <span class="section-seven highlight">*</span> are required</p>
+
+        <form method="POST" id="form">
+            <input type="hidden" name="access_key" value="f888fdbf-58b0-4422-8fb9-4ad97e5aa04b">
+
+            <label for="details">Explain your project and the services you are interested in <span
+                    class="section-seven highlight">*</span></label>
+            <textarea id="details" name="details" required></textarea>
+
+            <div class="section-seven row-group">
+                <div class="section-seven field-wrapper">
+                    <label for="fname">First Name <span class="section-seven highlight">*</span></label>
+                    <input type="text" id="fname" name="fname" placeholder="Your first name here..." required>
+                </div>
+                <div class="section-seven field-wrapper">
+                    <label for="lname">Last Name</label>
+                    <input type="text" id="lname" name="lname" placeholder="Your last name here...">
+                </div>
+            </div>
+
+            <div class="section-seven row-group">
+                <div class="section-seven field-wrapper">
+                    <label for="user-email">Email <span class="section-seven highlight">*</span></label>
+                    <input type="email" id="user-email" name="user-email" placeholder="Your email here..." required>
+                </div>
+                <div class="section-seven field-wrapper">
+                    <label for="user-phone">Phone Number <span class="section-seven highlight">*</span></label>
+                    <input type="tel" id="user-phone" name="user-phone" placeholder="Your phone number here..."
+                        required>
+                </div>
+            </div>
+
+            <div class="section-seven field-wrapper">
+                <label for="company-site">Company Website <span class="section-seven highlight">*</span></label>
+                <input type="url" id="company-site" name="company-site" placeholder="Your website URL here..." required>
+            </div>
+
+            <div class="section-seven checkbox-wrapper">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">By submitting this form I agree to our <a href="#">privacy policy</a></label>
+            </div>
+
+            <button type="submit">SEND</button>
+            <div id="result"></div>
+
+        </form>
+    </div>
+
+
+    <!-- <a href="https://wa.me/1234567890" target="_blank" class="section-seven whatsapp-float">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a> -->
+
+
+    <!--seventh section-->
+
+
+    </section>
+    <div class="newsletter-container">
+        <h5 class="newsletter-title">Subscribe to our newsletter</h5>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Your email here..." required>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+
+    <section class="section-seven">
+
+
+        <footer class="text-center text-md-start">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="footer-logo">
+                            <a href="index.html">
+                                <img src="pradeep.-media-white.png" alt="Product Logo">
+                            </a>
+                        </div>
+                        <div class="footer-social-icons">
+                            <a href="#"></a>
+                            <a href="#"></a>
+                        </div>
+                        <p class="footer-address">26-85/B,<br>VenkataKrishna Puram,<br>PedaKakani(M),<br>Guntur 522509
+                        </p>
+                    </div>
+                    <div class="col-md-3 footer-column">
+                        <h6 class="footer-title">SEO Services</h6>
+                        <a href="#">International SEO</a>
+                        <a href="#">SEO Audit</a>
+                        <a href="#">Technical SEO</a>
+                        <a href="#">Website Migrations</a>
+                        <a href="#">Local SEO</a>
+                    </div>
+                    <div class="col-md-3 footer-column">
+                        <h6 class="footer-title">PPC Services</h6>
+                        <a href="#">Social Media Advertising</a>
+                        <a href="#">PPC Audit Services</a>
+                        <a href="#">Google Shopping</a>
+                        <a href="#">Programmatic Advertising</a>
+                    </div>
+                    <div class="col-md-3 footer-column">
+                        <h6 class="footer-title">Resources</h6>
+                        <a href="#">Insights</a>
+                        <a href="#">About us</a>
+                        <a href="#">Partners network</a>
+                    </div>
+
+                </div>
+                <div class="col-md-2 gap-lg-3" style="display: flex; justify-content: space-between;  align-items: center; ;">
+                    <!-- Example content aligned horizontally -->
+                    <i class="bi bi-facebook" style="font-size: 1.5rem; color: #1877F2; "></i>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                        class="bi bi-twitter-x" viewBox="0 0 16 16">
+                        <path
+                            d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                    </svg> <i class="bi bi-instagram" style="font-size: 1.5rem; color: #E4405F;"></i>
+                        <i class="bi bi-youtube" style="font-size: 1.5rem; color: #FF0000;"></i>
+                </div>
+                <div class="right-social" style="justify-content: right; margin-top:-10px ;">
+                    <img  class="meta"  src="Meta-logo-2.png" alt="meta"/>
+                    <img   class="google" src="Google-logo-2.png" alt="google"/>
+                </div>
+
+
+                <div class="line"></div>
+                <div class="footer-bottom">
+                    <div>
+                        <a href="#">Privacy Policy</a> | <a href="#">Cookies</a>
+                    </div>
+                    <div>
+                        <p>&copy; 2025 PradeepMedia ® All rights reserved</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+
+
+
+    <script>
+        document.querySelectorAll(".svc-accordion-button").forEach(button => {
+            button.addEventListener("click", function () {
+                const icon = this.querySelector(".icon");
+                if (this.classList.contains("collapsed")) {
+                    icon.textContent = "+";
+                } else {
+                    icon.textContent = "-";
+                }
+            });
+        });
+
+// Get references to the form and result display elements
+const form = document.getElementById('form');
+const result = document.getElementById('result');
+
+// Listen for the form submit event
+form.addEventListener('submit', function(e) {
+    // Prevent the default form submission behavior (page reload)
+    e.preventDefault();
+
+    // Create a FormData object from the form
+    const formData = new FormData(form);
+
+    // Convert FormData to a regular object
+    const object = Object.fromEntries(formData);
+
+    // Convert the object to a JSON string
+    const json = JSON.stringify(object);
+
+    // Show a loading message
+    result.innerHTML = "Please wait...";
+
+    // Send the JSON data to the Web3Forms API using fetch
+    fetch('https://api.web3forms.com/submit', {
+        method: 'POST', // HTTP method
+        headers: {
+            'Content-Type': 'application/json', // Sending JSON data
+            'Accept': 'application/json'         // Expecting JSON response
+        },
+        body: json // Payload
+    })
+    .then(async (response) => {
+        // Parse the JSON response
+        let json = await response.json();
+
+        // If response status is 200 (OK), show success message
+        if (response.status == 200) {
+            result.innerHTML = json.message;
+        } else {
+            // Otherwise, log the response and show error message
+            console.log(response);
+            result.innerHTML = json.message;
+        }
+    })
+    .catch(error => {
+        // Catch and log any errors that occur during fetch
+        console.log(error);
+        result.innerHTML = "Something went wrong!";
+    })
+    .then(function() {
+        // Reset the form after submission
+        form.reset();
+
+        // Hide the result message after 3 seconds
+        setTimeout(() => {
+            result.style.display = "none";
+        }, 3000);
+    });
+});
+
+
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>

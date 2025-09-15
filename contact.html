@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Digital Marketing</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- <script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.7.0/vanilla-tilt.min.js"></script> -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+
+    <!-- Google Fonts -->
+    <!-- <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&family=Playfair+Display:wght@700&display=swap"
+        rel="stylesheet"> -->
+
+    <!-- Bootstrap Icons -->
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css"> -->
+
+    <!--style sheet-->
+    <link rel="stylesheet" href="websiteDevelopment.css">
+
+    <!--partcles-->
+    <!-- <script src="https://cdn.jsdelivr.net/particles.js/2.0.0/particles.min.js"></script> -->
+
+
+    <style>
+   /* Common Styling for Floating Buttons */
+        .floating-btn {
+            position: fixed;
+            bottom: 20px;
+            background-color: #25D366;
+            /* Default WhatsApp Green */
+            color: white;
+            font-size: 1.3rem;
+            padding: 15px;
+            border-radius: 50%;
+            text-align: center;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+            transition: background 0.3s ease, transform 0.3s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-decoration: none;
+        }
+
+        /* Hover Effect */
+        .floating-btn:hover {
+            transform: scale(1.1);
+        }
+
+        /* WhatsApp Button - Positioned on the RIGHT */
+        .whatsapp-btn {
+            right: 20px;
+            background-color: #25D366;
+        }
+
+        /* Contact Button - Positioned on the LEFT */
+        .contact-btn {
+            left: 20px;
+            background-color: #007bff;
+            /* Blue for phone */
+        }
+
+        /* Phone Icon Hover Effect */
+        .contact-btn:hover {
+            background-color: #0056b3;
+        }
+    </style>
+</head>
+
+<body>
+    <!-- WhatsApp Floating Button (Right Side) -->
+    <a href="https://wa.me/8885757652" target="_blank" class="floating-btn whatsapp-btn">
+        <i class="fa-brands fa-whatsapp"></i>
+    </a>
+
+    <!-- Contact (Phone Call) Floating Button (Left Side) -->
+    <a href="tel:+918885757652" class="floating-btn contact-btn">
+        <i class="fa-solid fa-phone"></i>
+    </a>
+
+
+    <!-- Top Navbar -->
+    <div class="top-navbar d-flex justify-content-between align-items-center px-3">
+        <div>
+            <i class="bi bi-geo-alt"></i> Brodipet, guntur
+            <span class="mx-2">|</span>
+            <i class="bi bi-telephone"></i> <a href="tel:+918885757652">8885757652</a>
+        </div>
+        <div class="icons">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-youtube"></i></a>
+        </div>
+    </div>
+
+    <!-- Main Navbar -->
+       <!-- Main Navbar -->
+       <nav class="navbar navbar-expand-lg sticky-top navbar-light bg-white">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="pradeep.media-final.png" alt="add Campus">
+                <!-- Replace with your logo image -->
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <!-- <li class="nav-item"><a class="nav-link" href="websiteDevelopment.html">Website Development</a></li> -->
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="Seo-audit.html" role="button"
+                            data-bs-toggle="dropdown">services</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="websitedevelopment.html"><img src="Flower.png"> website
+                                    development</a></li>
+                            <li><a class="dropdown-item" href=""><img src="Flower.png"> Data-Analyst</a></li>
+                            <li><a class="dropdown-item" href="seo-audit.html"><img src="Flower.png">SEO</a></li>
+
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="Seo-audit.html" role="button"
+                            data-bs-toggle="dropdown">SEO</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="technical-seo.html"><img src="Flower.png"> Technical
+                                    SEO</a></li>
+                            <li><a class="dropdown-item" href="seo-audit.html"><img src="Flower.png"> SEO Audits</a>
+                            </li>
+                            <li><a class="dropdown-item" href="local-seo.html"><img src="Flower.png"> local-SEO</a></li>
+                            <li><a class="dropdown-item" href="international-Seo.html"><img src="Flower.png">
+                                    International SEO</a></li>
+                            <li><a class="dropdown-item" href="ai-seo-optimization.html"> <img src="Flower.png"> AI SEO
+                                    Optimization</a></li>
+                            <li><a class="dropdown-item" href="optimization-max.html"> <img src="Flower.png">
+                                    Optimization max</a></li>
+                            <li><a class="dropdown-item" href="e-commerce-seo.html"> <img src="Flower.png"> E-commerce
+                                    SEO</a></li>
+                            <li><a class="dropdown-item" href="contentmarketing.html"><img src="Flower.png"> Content
+                                    Marketing</a></li>
+                            <li><a class="dropdown-item" href="seo-migration-services.html"> <img src="Flower.png"> SEO
+                                    Migration Services</a>
+                            </li>
+                        </ul>
+                    </li>
+
+
+                    <!-- <li class="nav-item"><a class="nav-link" href="#">Data Analytics</a></li> -->
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Paid
+                            Media</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="ppc.html"><img src="Flower.png">PPC</a></li>
+                            <li><a class="dropdown-item" href="ppcauditsservices.html"><img src="Flower.png">PPC Audits
+                                    Services </a></li>
+                            <li><a class="dropdown-item" href="programatic-ad.html"><img src="Flower.png">Programmatic
+                                    Advertising</a></li>
+                            <li><a class="dropdown-item" href="googleShopping.html"><img src="Flower.png">Google
+                                    Shopping</a></li>
+                        </ul>
+                    </li>
+
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Social
+                            Media</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="instagramads.html"><img src="Flower.png">Instagram
+                                    Ads</a></li>
+                            <li><a class="dropdown-item" href="facebookads.html"><img src="Flower.png">Facebook Ads</a>
+                            </li>
+                            <li><a class="dropdown-item" href="Linkdinads.html"><img src="Flower.png">Linkedin Ads</a>
+                            </li>
+                            <li><a class="dropdown-item" href="youtubeads.html"><img src="Flower.png">Youtube Ads</a>
+                            </li>
+                            <!-- <li><a class="dropdown-item" href="">Reddit Ads</a></li> -->
+                            <li><a class="dropdown-item" href="analytic&reporting.html"><img src="Flower.png">Analytics
+                                    & Reporting</a></li>
+                        </ul>
+                    </li>
+                    <li><a class="nav-link" href="about.html">About</a></li>
+
+                </ul>
+                <a href="contact.html"><button class="contatus">contact-us</button></a>
+            </div>
+        </div>
+    </nav>
+
+
+    <!--navbar Section end-->
+
+
+    <!--hero section with breadcrumb-->
+
+
+    <div class="container-1">
+        <nav class="hero-breadcrumb">
+            <span class="hero-breadcrumb"><a href=""> </a> <span class="bread-crumb-bold"><a href="index.html">Home</a>
+                </span> / <span class="breadcrumb-black">contact us</span></span>
+        </nav>
+        <div class="hero-section-gradient">
+            <h1>
+                <span> Digital transformation, powered by creativity.</span>
+            </h1>
+        </div>
+        <p class="hero-paragraph"> "Boost your online presence with high-performance websites, strategic designs, and seamless user experiences that captivate your audience. Ready to grow your brand? Contact us today for expert digital marketing solutions tailored to your goals!"</p>
+
+        <!-- <button class="contatus-1">get in touch</button> -->
+
+    </div>
+
+    <!--second section-->
+<!-- 
+    <section class="seo-section">
+        <div class="seo-container">
+            <div class="seo-heading">
+                <h1>
+                    Bespoke website development, tailored to your business vision.<span>.</span>
+                </h1>
+            </div>
+            <div class="seo-content">
+                <p>
+                    At Pradeep Media, we don’t believe in one-size-fits-all web solutions. As a trusted website
+                    development agency, we take the time to understand your business, industry, and goals to build a
+                    digital presence that drives long-term success. From <strong class="highlight">custom website
+                        development</strong> and on-page optimisation to <strong class="highlight">digital
+                        branding</strong> and online PR, we act as an extension of your team — ensuring every move we
+                    make is aligned with your growth.
+                </p>
+
+            </div>
+        </div>
+    </section> -->
+
+    <!--section three-->
+
+   
+
+
+
+
+
+
+    <!--contact form-->
+
+    <div class="section-seven contact-wrapper">
+        <h1>Get in touch.</h1>
+        <p>Fields marked with an <span class="section-seven highlight">*</span> are required</p>
+
+        <form method="POST" id="form">
+            <input type="hidden" name="access_key" value="f888fdbf-58b0-4422-8fb9-4ad97e5aa04b">
+
+            <label for="details">Explain your project and the services you are interested in <span
+                    class="section-seven highlight">*</span></label>
+            <textarea id="details" name="details" required></textarea>
+
+            <div class="section-seven row-group">
+                <div class="section-seven field-wrapper">
+                    <label for="fname">First Name <span class="section-seven highlight">*</span></label>
+                    <input type="text" id="fname" name="fname" placeholder="Your first name here..." required>
+                </div>
+                <div class="section-seven field-wrapper">
+                    <label for="lname">Last Name</label>
+                    <input type="text" id="lname" name="lname" placeholder="Your last name here...">
+                </div>
+            </div>
+
+            <div class="section-seven row-group">
+                <div class="section-seven field-wrapper">
+                    <label for="user-email">Email <span class="section-seven highlight">*</span></label>
+                    <input type="email" id="user-email" name="user-email" placeholder="Your email here..." required>
+                </div>
+                <div class="section-seven field-wrapper">
+                    <label for="user-phone">Phone Number <span class="section-seven highlight">*</span></label>
+                    <input type="tel" id="user-phone" name="user-phone" placeholder="Your phone number here..."
+                        required>
+                </div>
+            </div>
+
+            <div class="section-seven field-wrapper">
+                <label for="company-site">Company Website <span class="section-seven highlight">*</span></label>
+                <input type="url" id="company-site" name="company-site" placeholder="Your website URL here..." required>
+            </div>
+
+            <div class="section-seven checkbox-wrapper">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">By submitting this form I agree to our <a href="#">privacy policy</a></label>
+            </div>
+
+            <button type="submit">SEND</button>
+            <div id="result"></div>
+
+        </form>
+    </div>
+
+  
+
+    <!--seventh section-->
+
+
+    </section>
+    <div class="newsletter-container">
+        <h5 class="newsletter-title">Subscribe to our newsletter</h5>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Your email here..." required>
+            <button type="submit">Send</button>
+        </form>
+    </div>
+
+
+    <section class="section-seven">
+
+
+        <footer class="text-center text-md-start">
+            <div class="container">
+                <div class="row">
+                    <div class="col-md-3">
+                        <div class="footer-logo">
+                            <a href="index.html">
+                                <img src="pradeep.-media-white.png" alt="Product Logo">
+                            </a>
+                        </div>
+                        <div class="footer-social-icons">
+                            <a href="#"></a>
+                            <a href="#"></a>
+                        </div>
+                        <p class="footer-address">26-85/B,<br>VenkataKrishna Puram,<br>PedaKakani(M),<br>Guntur 522509
+                        </p>
+                    </div>
+                    <div class="col-md-3 footer-column">
+                        <h6 class="footer-title">SEO Services</h6>
+                        <a href="#">International SEO</a>
+                        <a href="#">SEO Audit</a>
+                        <a href="#">Technical SEO</a>
+                        <a href="#">Website Migrations</a>
+                        <a href="#">Local SEO</a>
+                    </div>
+                    <div class="col-md-3 footer-column">
+                        <h6 class="footer-title">PPC Services</h6>
+                        <a href="#">Social Media Advertising</a>
+                        <a href="#">PPC Audit Services</a>
+                        <a href="#">Google Shopping</a>
+                        <a href="#">Programmatic Advertising</a>
+                    </div>
+                    <div class="col-md-3 footer-column">
+                        <h6 class="footer-title">Resources</h6>
+                        <a href="#">Insights</a>
+                        <a href="#">About us</a>
+                        <a href="#">Partners network</a>
+                    </div>
+
+                </div>
+                <div class="col-md-2 gap-lg-3" style="display: flex; justify-content: space-between;  align-items: center; ;">
+                    <!-- Example content aligned horizontally -->
+                    <i class="bi bi-facebook" style="font-size: 1.5rem; color: #1877F2; "></i>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor"
+                        class="bi bi-twitter-x" viewBox="0 0 16 16">
+                        <path
+                            d="M12.6.75h2.454l-5.36 6.142L16 15.25h-4.937l-3.867-5.07-4.425 5.07H.316l5.733-6.57L0 .75h5.063l3.495 4.633L12.601.75Zm-.86 13.028h1.36L4.323 2.145H2.865z" />
+                    </svg> <i class="bi bi-instagram" style="font-size: 1.5rem; color: #E4405F;"></i>
+                        <i class="bi bi-youtube" style="font-size: 1.5rem; color: #FF0000;"></i>
+                </div>
+                <div class="right-social" style="justify-content: right; margin-top:-10px ;">
+                    <img  class="meta"  src="Meta-logo-2.png" alt="meta"/>
+                    <img   class="google" src="Google-logo-2.png" alt="google"/>
+                </div>
+
+
+                <div class="line"></div>
+                <div class="footer-bottom">
+                    <div>
+                        <a href="#">Privacy Policy</a> | <a href="#">Cookies</a>
+                    </div>
+                    <div>
+                        <p>&copy; 2025 PradeepMedia ® All rights reserved</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </section>
+
+
+
+    <script>
+        document.querySelectorAll(".svc-accordion-button").forEach(button => {
+            button.addEventListener("click", function () {
+                const icon = this.querySelector(".icon");
+                if (this.classList.contains("collapsed")) {
+                    icon.textContent = "+";
+                } else {
+                    icon.textContent = "-";
+                }
+            });
+        });
+
+        
+        const form = document.getElementById('form');
+const result = document.getElementById('result');
+
+form.addEventListener('submit', function(e) {
+    const formData = new FormData(form);
+    e.preventDefault();
+
+    const object = Object.fromEntries(formData);
+    const json = JSON.stringify(object);
+
+    result.innerHTML = "Please wait..."
+
+    fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+            },
+            body: json
+        })
+        .then(async (response) => {
+            let json = await response.json();
+            if (response.status == 200) {
+                result.innerHTML = json.message;
+            } else {
+                console.log(response);
+                result.innerHTML = json.message;
+            }
+        })
+        .catch(error => {
+            console.log(error);
+            result.innerHTML = "Something went wrong!";
+        })
+        .then(function() {
+            form.reset();
+            setTimeout(() => {
+                result.style.display = "none";
+            }, 3000);
+        });
+});
+
+
+
+
+
+    </script>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
